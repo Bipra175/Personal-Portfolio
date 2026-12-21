@@ -1,15 +1,38 @@
-# Bipra Pokhrel — Portfolio
+# Bipra Pokhrel — Personal Portfolio
 
-Personal portfolio covering software development experience, selected ERP projects, technical skills and professional services. Built with HTML, CSS and JavaScript.
+My personal portfolio showcasing my software development experience, professional projects, technical skills and educational background.
 
-## Local development
+## Live Website
 
-Open `index.html` in a browser or serve the directory with `python -m http.server 8000`.
+https://bipra175.github.io/Personal-Portfolio/
 
-## GitHub Pages
+## Technologies Used
 
-Copy the contents of this directory into the repository root. In Settings → Pages, select the main branch and root folder. The canonical URL, social metadata and sitemap assume `https://bipra175.github.io/Personal-Portfolio/`; update them if the published address differs. GitHub project sites do not control the host-root robots.txt.
+- HTML5
+- CSS3
+- JavaScript
+- Git and GitHub
+- GitHub Pages
 
-## Content maintenance
+## Features
 
-Replace `assets/Bipra_Pokhrel_CV.pdf` when the CV changes. Review personal contact details and employment dates before publication. Add only approved, anonymized client screenshots and public project links. Client source code and internal data are not included.
+- Responsive website design
+- Professional experience and project showcase
+- Technical skills and services
+- Education and certifications
+- Downloadable CV
+- Contact and professional profile links
+
+## Running Locally
+
+Clone the repository and open `index.html` in your browser.
+
+## Deployment
+
+Hosted on GitHub Pages from the `main` branch.
+
+## Author
+
+**Bipra Pokhrel**
+
+Software Developer | Python | ERPNext | Frappe Framework | Full-Stack Development
